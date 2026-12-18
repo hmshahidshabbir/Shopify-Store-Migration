@@ -1,0 +1,21 @@
+# Python / build artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+.venv/
+venv/
+
+# Local app data and logs
+runs/
+profiles.json
+tool_path.txt
+instance.json
+dashboard_error.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

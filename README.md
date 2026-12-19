@@ -2,186 +2,223 @@
 
 # Shopify Store Migration
 
-### From a blank Shopify store to a demo-populated storefront — without hours of manual setup.
+### Turn hours of Shopify demo-store setup into a guided workflow that takes minutes.
 
-**Install the Shopify app. Connect your stores. Add your credentials. Start migrating.**
+**Install the app. Connect your stores. Add your credentials. Choose what to import. Run.**
 
-A Windows desktop utility built for Shopify developers who regularly set up stores, reproduce demo storefronts, or move supported data between client stores.
+A Windows desktop utility for Shopify developers and agencies who build stores for clients, work with premium theme demos, or move supported data between Shopify stores.
 
 <p>
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/Interface-Desktop-20232A?style=for-the-badge" alt="Desktop application">
-  <img src="https://img.shields.io/badge/Workflows-2-16A34A?style=for-the-badge" alt="Two workflows">
-  <img src="https://img.shields.io/badge/Languages-English%20%2F%20Urdu-orange?style=for-the-badge" alt="English and Urdu">
+  <a href="https://www.shopify.com/">
+    <img src="https://img.shields.io/badge/Shopify-Store%20Platform-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify">
+  </a>
+  <a href="https://themeforest.net/">
+    <img src="https://img.shields.io/badge/ThemeForest-Theme%20Marketplace-82B440?style=for-the-badge&logo=envato&logoColor=white" alt="ThemeForest">
+  </a>
+  <a href="https://elements.envato.com/">
+    <img src="https://img.shields.io/badge/Envato-Theme%20%26%20Creative%20Assets-82B440?style=for-the-badge&logo=envato&logoColor=white" alt="Envato">
+  </a>
+  <br>
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/Desktop%20App-StoreBridge-087F6E?style=for-the-badge" alt="StoreBridge desktop app">
+  <img src="https://img.shields.io/badge/Interface-English%20%2F%20Urdu-orange?style=for-the-badge" alt="English and Urdu">
 </p>
 
-[Get started](#-get-started) · [See how it works](#-how-it-works) · [Screenshots](#-screenshots) · [Features](#-what-it-does)
+[Quick Start](#-quick-start) · [Screenshots](#-see-it-in-action) · [Workflows](#-two-workflows-one-tool) · [Features](#-built-to-save-developer-time)
 
 </div>
 
 ---
 
-## The problem: store setup takes time
+## Why this tool?
 
-If you build Shopify stores for clients, you know the routine:
+Setting up a Shopify store from a premium theme demo can involve a lot of repetitive work.
 
-- Install a theme and open its demo storefront.
-- Recreate the demo's products and collections.
-- Download, upload, and organize product images.
-- Re-enter descriptions, blog content, and other supported data.
-- Repeat the same setup work for another client store.
+You install a theme, open its demo, then start rebuilding the experience: adding products, uploading images, recreating collections, copying descriptions, and setting up blog content. If you do this for multiple clients, you repeat much of that work again and again.
 
-That can turn a simple theme setup into **hours of repetitive work**.
+**Shopify Store Migration is designed to automate the supported data-transfer part of that process.**
 
-## The idea: let the migration engine do the repetitive part
-
-Shopify Store Migration brings the supported migration process into one desktop dashboard.
-
-For a compatible theme demo workflow, you can use the theme provider's publicly accessible demo storefront as the source, connect your own Shopify store, choose what to import, and let the tool handle the supported data.
-
-The goal is simple: **turn hours of manual demo-content setup into a workflow that can often be completed in minutes.** Actual time depends on the amount of data, storefront availability, network speed, and Shopify API limits.
+Instead of manually recreating every supported item, use the demo storefront or another Shopify store as your source, connect the destination, choose the data, and let the migration engine do the repetitive work.
 
 <div align="center">
 
-```text
-THEME DEMO / SOURCE STORE
-          │
-          ▼
-   Shopify Store Migration
-   • Connect
-   • Check
-   • Select
-   • Import
-          │
-          ▼
-     YOUR SHOPIFY STORE
-```
+### The simple idea
+
+<table>
+<tr>
+<td align="center" width="28%">
+
+**THEME DEMO**
+
+ThemeForest · Envato · Other providers
+
+</td>
+<td align="center" width="12%">
+
+### ➜
+
+</td>
+<td align="center" width="32%">
+
+**STOREBRIDGE**
+
+Connect · Check · Select · Import
+
+</td>
+<td align="center" width="12%">
+
+### ➜
+
+</td>
+<td align="center" width="16%">
+
+**YOUR STORE**
+
+Shopify
+
+</td>
+</tr>
+</table>
+
+**From hours of repetitive setup to a guided migration that can often finish in minutes.**
 
 </div>
 
-## 🎨 Workflow 1 — Theme Demo → My Store
+> Actual migration time depends on the amount of content, source storefront availability, network speed, Shopify API limits, and the resources being imported.
 
-### Bring a theme demo's supported storefront content into your Shopify store
+## 🎨 Two workflows. One tool.
 
-Bought or selected a theme from a provider such as **ThemeForest / Envato** or another theme marketplace?
+### 1. Theme Demo → My Store
 
-If the theme has an accessible demo storefront and its content is supported by the migration engine, you can use that demo as the source instead of manually rebuilding everything from scratch.
+**Start with a theme demo. Finish with a store populated with its supported demo content.**
 
-**Typical workflow**
+Bought a Shopify theme from [ThemeForest](https://themeforest.net/), [Envato](https://elements.envato.com/), or another theme provider?
 
-1. Create or open the Shopify store you are setting up.
-2. Install the Shopify app / theme as required by the existing workflow.
-3. Open the theme provider's demo storefront.
-4. Launch the desktop utility and enter the required source and destination details.
-5. Choose the available import options and start the process.
-6. Review the logs and migration report.
+When the theme has an accessible demo storefront, this workflow can use that storefront as the source. Connect the Shopify store where you installed the theme, provide the required details, select what you want to import, and start.
 
-**What can come across?**
+<details>
+<summary><strong>What does the workflow look like?</strong></summary>
 
-Depending on what the demo storefront exposes and what the migration engine supports, this can include:
+1. Create or open the Shopify store you control.
+2. Install the theme and make its demo storefront available through the supported workflow.
+3. Enter the demo storefront URL and any required demo password.
+4. Connect the destination Shopify store with the required Admin API credentials.
+5. Choose the import options already provided by the dashboard.
+6. Run the importer and follow its progress and logs.
 
-- Products and product information
+</details>
+
+**Supported demo content may include:**
+
+- Product information
 - Product images
 - Collections
 - Blog content
 - Other supported storefront data and assets
 
-The aim is to get your store populated with the demo's available products, images, and content, so you can move on to client-specific customization rather than manually entering demo data item by item.
+The benefit: your starting store can be populated with the demo's available products, images, and content, leaving you to focus on branding, configuration, and client-specific changes instead of manually entering demo data item by item.
 
-> **Important:** This workflow imports supported data exposed by the demo storefront. It does not automatically copy a theme's private source code, licensed theme files, unpublished settings, apps, backend data, or every part of the original demo. You must have the appropriate rights to use the theme and its content.
+### 2. Shopify Store → Shopify Store
 
-## 🔁 Workflow 2 — Shopify Store → Shopify Store
+**Move supported data directly between two Shopify stores.**
 
-### Move supported data from one Shopify store to another
+Connect a source store and a destination store using Shopify Admin API credentials. The importer checks the connections and transfers the resources supported by the migration engine and permitted by the granted API scopes.
 
-When you already have a source Shopify store, use the direct Admin API workflow.
+Useful when you need to:
 
-Connect the source and destination stores using the required Shopify app credentials and access scopes. The tool checks the connections and migrates the supported resources available to those credentials.
+- Move a client's supported catalogue to a new store.
+- Reuse product and collection data across client stores.
+- Set up multiple stores with similar catalogues.
+- Reduce manual copy-and-paste work between stores.
 
-Useful for:
+## 👀 See it in action
 
-- Moving a client's existing catalogue to a new store
-- Reusing supported product and collection data across stores
-- Setting up multiple client stores with similar catalogues
-- Reducing repetitive copy-and-paste work between stores
-
-The exact resources available depend on the migration engine and the permissions granted by each store.
-
-## ⚡ How it works
-
-<div align="center">
-
-| Step | What you do |
-|:---:|---|
-| **1** | Choose **Theme Demo → My Store** or **Store → Store** |
-| **2** | Add the source and destination store details |
-| **3** | Enter the required credentials locally |
-| **4** | Run connection checks and review available data |
-| **5** | Select import options and start the migration |
-| **6** | Follow progress, logs, history, and reports where supported |
-
-</div>
-
-**No need to manually recreate every supported product, image, collection, or blog entry one by one.** Configure the workflow, review what is available, and let the migration engine handle the repetitive transfer.
-
-## 📸 Screenshots
-
-<p align="center"><i>Application screenshots will be added here. The filenames below are ready for the repository's screenshot folder.</i></p>
+The screenshots below are from the actual StoreBridge desktop dashboard.
 
 <table>
-  <tr>
-    <td width="50%" align="center">
-      <b>01 · Main dashboard</b><br>
-      <sub>Start a migration and access saved store profiles.</sub><br><br>
-      <img src="docs/screenshots/dashboard.png" alt="Main dashboard" width="100%">
-    </td>
-    <td width="50%" align="center">
-      <b>02 · Choose migration workflow</b><br>
-      <sub>Select the demo storefront or direct store-to-store workflow.</sub><br><br>
-      <img src="docs/screenshots/migration-modes.png" alt="Migration workflow selection" width="100%">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>03 · Connect your stores</b><br>
-      <sub>Configure source and destination details and check connections.</sub><br><br>
-      <img src="docs/screenshots/store-connection.png" alt="Store connection screen" width="100%">
-    </td>
-    <td width="50%" align="center">
-      <b>04 · Migration activity</b><br>
-      <sub>Monitor progress and inspect logs or reports where supported.</sub><br><br>
-      <img src="docs/screenshots/import-progress.png" alt="Migration progress and logs" width="100%">
-    </td>
-  </tr>
+<tr>
+<td colspan="2" align="center">
+<strong>Migration running — progress, counters, and controls</strong><br>
+<img src="docs/screenshots/run-overview.png" alt="StoreBridge importer running with progress, created skipped and failed counters, and stop control" width="100%">
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<strong>Step 1 — Choose your workflow</strong><br>
+<img src="docs/screenshots/workflow.png" alt="Choose Theme demo to My new store or Shopify store to Shopify store" width="100%">
+</td>
+<td width="50%" align="center">
+<strong>Step 2 — Enter the demo storefront</strong><br>
+<img src="docs/screenshots/demo-store.png" alt="Demo store URL and password step" width="100%">
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<strong>Step 3 — Connect your destination</strong><br>
+<img src="docs/screenshots/destination.png" alt="Destination store domain and Shopify Admin API credential options" width="100%">
+</td>
+<td width="50%" align="center">
+<strong>Step 4 — Choose what to import</strong><br>
+<img src="docs/screenshots/options.png" alt="Import options including everything, images, products and collections, blogs, and verifier" width="100%">
+</td>
+</tr>
 </table>
 
-Add real application captures to `docs/screenshots/` with the filenames shown above. Hide access tokens, private store information, and customer data before publishing.
+## ⚡ Built to save developer time
 
-## 🧰 What it does
+| Without a migration workflow | With Shopify Store Migration |
+|---|---|
+| Manually recreate supported demo products | Import supported product data from the source |
+| Download and re-upload images one by one | Let the importer process supported images |
+| Rebuild collections manually | Transfer supported collections |
+| Copy blog content manually | Import supported blog content |
+| Repeat setup steps across client stores | Reuse saved store configuration |
+| Run scripts and keep track manually | Use a guided dashboard with progress and run history |
 
-- **Two migration workflows** — demo storefront to your store, or Shopify store to Shopify store.
-- **Guided dashboard** — a five-step workflow to keep setup and migration organized.
-- **Import options** — use the import choices already provided by the migration engine and dashboard.
-- **Connection checks** — verify store connections before starting.
-- **Pre-import counts** — review available item counts where supported.
-- **Progress and logs** — follow the run and inspect available migration activity.
-- **Run history and reports** — review previous runs and results where supported.
-- **Saved profiles** — reuse store configuration such as domains.
-- **Light and dark themes** — choose the dashboard appearance.
-- **English and Urdu UI** — use the interface language that suits you.
+### What you get in the dashboard
 
-Access tokens are not intended to be saved in profiles. Credentials are entered locally; review the code and your own security requirements before using production stores.
+- **Five-step guided workflow** — mode, source, destination, options, and run.
+- **Saved profiles** — save reusable configuration such as store domains.
+- **Connection checks** — test destination connectivity before importing.
+- **Pre-import counts** — review available counts where supported.
+- **Import selection** — choose from the existing options in the dashboard.
+- **Live run view** — see progress, elapsed time, and created / skipped / failed counters estimated from logs.
+- **Logs and manual details** — expand the run details when you need to inspect activity or answer prompts manually.
+- **History and reports** — review previous runs and reports where supported.
+- **Light / dark theme** — choose your preferred appearance.
+- **English / Urdu interface** — switch the dashboard language.
 
-## 🚀 Get started
+## 🧭 How it works
+
+```mermaid
+flowchart TD
+    A["Open StoreBridge"] --> B{"Choose workflow"}
+    B --> C["Theme Demo → My Store"]
+    B --> D["Shopify Store → Shopify Store"]
+    C --> E["Enter demo storefront details"]
+    D --> F["Connect source store"]
+    E --> G["Connect destination store"]
+    F --> G
+    G --> H["Test connection and review available data"]
+    H --> I["Choose import options"]
+    I --> J["Run migration"]
+    J --> K["Review progress, logs and report"]
+```
+
+**Your part:** install the app, enter the store details and credentials, choose the data, and start the run.
+
+**The tool's part:** handle the supported migration steps through the bundled importer.
+
+## 🚀 Quick Start
 
 ### Platform requirements
 
 - Windows 10 or Windows 11 (64-bit)
 - Python 3.10 or newer for installation/build
-- Git (optional, if cloning the repository)
+- Git (optional, if cloning)
 - Microsoft Edge WebView2 Runtime (may already be installed)
 
-**The complete bundled application is Windows-only.** The migration engine included in this repository is a Windows `.exe`; macOS and Linux are not supported by this package.
+> The complete bundled application is Windows-only. The migration engine included in this repository is a Windows `.exe`; macOS and Linux are not supported by this package.
 
 ### 1. Install Python
 
@@ -189,9 +226,7 @@ Download Python from [python.org](https://www.python.org/downloads/windows/).
 
 During setup, enable **Add Python to PATH**.
 
-### 2. Download the project
-
-**Using Git**
+### 2. Get the project
 
 ```powershell
 git clone https://github.com/hmshahidshabbir/Shopify-Store-Migration.git
@@ -202,7 +237,7 @@ Or download the ZIP from the [GitHub repository](https://github.com/hmshahidshab
 
 ### 3. Run the installer
 
-Open PowerShell in the project folder and run:
+Open PowerShell in the project folder:
 
 ```powershell
 Set-ExecutionPolicy -Scope Process Bypass
@@ -217,9 +252,9 @@ The installer builds the dashboard, installs the dashboard and migration engine 
 
 It also creates Desktop and Start Menu shortcuts.
 
-### 4. Open the app
+### 4. Launch
 
-Launch **Shopify Store Migration** from the Desktop shortcut or Start Menu.
+Open **Shopify Store Migration** from the Desktop shortcut or Start Menu.
 
 ## 🛠️ Manual build
 
@@ -231,7 +266,7 @@ To build only the dashboard executable:
 
 This creates `ImporterDashboard.exe` in the repository folder. Keep it alongside `Shopify_Theme_Data_Importer.exe`; the dashboard launches the bundled engine.
 
-## 📂 Project structure
+## 📁 Repository structure
 
 ```text
 Shopify-Store-Migration/
@@ -247,38 +282,39 @@ Shopify-Store-Migration/
 ├── SECURITY.md
 └── docs/
     └── screenshots/
-        ├── dashboard.png
-        ├── migration-modes.png
-        ├── store-connection.png
-        └── import-progress.png
+        ├── run-overview.png
+        ├── workflow.png
+        ├── demo-store.png
+        ├── destination.png
+        └── options.png
 ```
 
-## 🔐 Security, compatibility & limitations
+## 🔐 Security, compatibility & important limitations
 
 - Shopify credentials are entered locally in the desktop application.
-- Saved profiles are for configuration such as store domains; access tokens are not intended to be saved.
+- Saved profiles are intended for configuration such as store domains; access tokens are not intended to be saved.
 - Review the code and your own security requirements before using production stores.
 - The bundled migration engine is a Windows executable; its source code is not included in this repository.
-- Do not rename or separate `Shopify_Theme_Data_Importer.exe` from the dashboard installation.
+- Keep `Shopify_Theme_Data_Importer.exe` alongside the dashboard installation. Do not rename or separate it.
 - Python is required on the developer/build machine. End users do not need Python after the dashboard has been built and installed.
 - The Shopify API version can be overridden with `SHOPIFY_API_VERSION`. The current source default is `2026-04`; check Shopify's currently supported API versions before changing it.
-- Import coverage depends on the bundled engine, the data exposed by the source, and the access scopes granted to the Shopify app. Not every Shopify resource or private field can be transferred.
-- Theme demo extraction is not a full theme clone and does not grant access to private theme source code or licensed assets.
-- Use only stores and content you are authorized to access and migrate. Review Shopify's terms, API requirements, and theme-provider licensing terms.
+- Import coverage depends on the bundled engine, source data availability, and the access scopes granted to the Shopify app. Not every Shopify resource or private field can be transferred.
+- Demo storefront extraction is **not** a full theme clone. It does not provide private theme source code, unpublished settings, apps, backend data, or rights to redistribute licensed theme files.
+- Use only stores and content you are authorized to access and migrate. Follow Shopify's requirements and the relevant theme provider's licensing terms.
 
 ## 🧯 Troubleshooting
 
-| Problem | What to check |
+| Issue | What to check |
 |---|---|
 | Dashboard does not start | Check `dashboard_error.log` next to the installed application. |
-| Dashboard cannot launch the engine | Confirm both `.exe` files are installed in the same directory. |
+| Dashboard cannot launch the importer | Confirm both `.exe` files are installed in the same directory. |
 | PowerShell blocks the installer | Run `Set-ExecutionPolicy -Scope Process Bypass` in the same PowerShell window, then retry. |
 | Python is not detected | Reinstall Python and enable **Add Python to PATH**. |
-| Desktop window does not open | Install the [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). |
+| Desktop window does not open | Install the [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). |
 
 ## 🤝 Contributing
 
-Bug reports, ideas, and improvements are welcome.
+Ideas, bug reports, and improvements are welcome.
 
 - [Open an issue](https://github.com/hmshahidshabbir/Shopify-Store-Migration/issues)
 - Fork the repository and submit a pull request with a clear description of your changes.
@@ -291,10 +327,10 @@ No open-source license is currently specified in this repository. Until a licens
 
 <div align="center">
 
-### Spend less time rebuilding demo content. Spend more time building stores.
+### Stop rebuilding demo content. Start building the store.
 
-**Shopify Store Migration** · A desktop utility for Shopify developers.
+**Shopify Store Migration** — a practical desktop utility for Shopify developers.
 
-[⭐ Star the repository](https://github.com/hmshahidshabbir/Shopify-Store-Migration) · [Report a bug](https://github.com/hmshahidshabbir/Shopify-Store-Migration/issues)
+[⭐ Star this repository](https://github.com/hmshahidshabbir/Shopify-Store-Migration) · [🐛 Report an issue](https://github.com/hmshahidshabbir/Shopify-Store-Migration/issues)
 
 </div>

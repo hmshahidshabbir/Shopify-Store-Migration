@@ -1,0 +1,7 @@
+Add real application screenshots here using these exact filenames:
+dashboard.png
+migration-modes.png
+store-connection.png
+import-progress.png
+
+Before publishing, hide access tokens, private store details, and customer information.

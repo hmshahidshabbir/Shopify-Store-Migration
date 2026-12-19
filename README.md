@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Shopify Store Migration
@@ -211,50 +212,132 @@ flowchart TD
 
 ## 🚀 Quick Start
 
+Install Shopify Store Migration on Windows 10 or Windows 11 (64-bit).
+
 ### Platform requirements
 
 - Windows 10 or Windows 11 (64-bit)
 - Python 3.10 or newer for installation/build
-- Git (optional, if cloning)
-- Microsoft Edge WebView2 Runtime (may already be installed)
+- Git (required only when cloning the repository)
+- Microsoft Edge WebView2 Runtime
+- Windows PowerShell
 
 > The complete bundled application is Windows-only. The migration engine included in this repository is a Windows `.exe`; macOS and Linux are not supported by this package.
 
-### 1. Install Python
+### Step 1 — Open Command Prompt
 
-Download Python from [python.org](https://www.python.org/downloads/windows/).
+1. Press `Windows + R`.
+2. Type `cmd`.
+3. Press Enter.
 
-During setup, enable **Add Python to PATH**.
+### Step 2 — Check and install dependencies
 
-### 2. Get the project
+First, check whether Windows Package Manager is available:
 
-```powershell
+```cmd
+winget --version
+```
+
+If Windows does not recognize `winget`, install or update **App Installer** from the Microsoft Store.
+
+Now run the following commands in CMD:
+
+**Check and install Git if missing:**
+
+```cmd
+where git >nul 2>&1 || winget install --id Git.Git -e --source winget
+```
+
+**Check and install Python if missing:**
+
+```cmd
+where py >nul 2>&1 || winget install --id Python.Python.3.12 -e --source winget
+```
+
+**Check and install Microsoft Edge WebView2 Runtime if missing:**
+
+```cmd
+winget install --id Microsoft.EdgeWebView2Runtime -e --source winget
+```
+
+> If Git or Python is installed, close CMD and open it again so Windows can refresh PATH.
+
+For manual Python installation, download it from [python.org](https://www.python.org/downloads/windows/) and enable **Add Python to PATH** during setup.
+
+### Step 3 — Verify dependencies
+
+Run:
+
+```cmd
+git --version
+py --version
+py -m pip --version
+powershell -NoProfile -Command "$PSVersionTable.PSVersion"
+```
+
+Make sure Python is version 3.10 or newer.
+
+### Step 4 — Download the project
+
+Run these commands in CMD:
+
+```cmd
+cd /d "%USERPROFILE%\Desktop"
+
 git clone https://github.com/hmshahidshabbir/Shopify-Store-Migration.git
+
 cd Shopify-Store-Migration
 ```
 
-Or download the ZIP from the [GitHub repository](https://github.com/hmshahidshabbir/Shopify-Store-Migration) and extract it.
+Alternatively, download the ZIP from the [GitHub repository](https://github.com/hmshahidshabbir/Shopify-Store-Migration), extract it, and open CMD inside the extracted project folder.
 
-### 3. Run the installer
+### Step 5 — Install Shopify Store Migration
 
-Open PowerShell in the project folder:
+Make sure CMD is currently open inside the project folder.
 
-```powershell
-Set-ExecutionPolicy -Scope Process Bypass
-.\install.ps1
+Run:
+
+```cmd
+powershell -NoProfile -ExecutionPolicy Bypass -File ".\install.ps1"
 ```
 
-The installer builds the dashboard, installs the dashboard and migration engine under:
+The installer will:
+
+- Prepare the dashboard build environment.
+- Install required Python build dependencies.
+- Build the desktop dashboard.
+- Prepare the migration engine.
+- Install the application under:
 
 ```text
 %LOCALAPPDATA%\Programs\ShopifyStoreMigration
 ```
 
-It also creates Desktop and Start Menu shortcuts.
+- Create Desktop and Start Menu shortcuts.
 
-### 4. Launch
+Wait until the installer finishes successfully.
 
-Open **Shopify Store Migration** from the Desktop shortcut or Start Menu.
+### Step 6 — Launch the application
+
+Open **Shopify Store Migration** using either:
+
+- The Desktop shortcut.
+- The Start Menu shortcut.
+
+Connect your Shopify stores, enter the required credentials, select the resources you want to import, and start your migration.
+
+### Troubleshooting
+
+| Issue | Solution |
+|---|---|
+| `git is not recognized` | Install Git, reopen CMD, and retry. |
+| `py is not recognized` | Install Python 3.10+ and enable Add Python to PATH. |
+| `winget is not recognized` | Install or update App Installer from Microsoft Store. |
+| Python build dependencies fail | Check your internet connection and run the installer again. |
+| PowerShell blocks the installer | Use the PowerShell command provided in Step 5. |
+| Desktop window does not open | Install the [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/). |
+
+> Python is required on the installation/build machine. End users do not need to install Python separately after a successful bundled installation.
 
 ## 🛠️ Manual build
 
@@ -308,9 +391,9 @@ Shopify-Store-Migration/
 |---|---|
 | Dashboard does not start | Check `dashboard_error.log` next to the installed application. |
 | Dashboard cannot launch the importer | Confirm both `.exe` files are installed in the same directory. |
-| PowerShell blocks the installer | Run `Set-ExecutionPolicy -Scope Process Bypass` in the same PowerShell window, then retry. |
+| PowerShell blocks the installer | Run the PowerShell command provided in Step 5. |
 | Python is not detected | Reinstall Python and enable **Add Python to PATH**. |
-| Desktop window does not open | Install the [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). |
+| Desktop window does not open | Install the [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/). |
 
 ## 🤝 Contributing
 
